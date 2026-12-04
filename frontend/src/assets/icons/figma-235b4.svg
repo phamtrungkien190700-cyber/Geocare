@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="69" height="15" viewBox="0 0 69 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Cellular Wi-Fi and battery">
+<g id="Group">
+<path id="Vector" d="M3 9H2C1.44772 9 1 9.44772 1 10V12C1 12.5523 1.44772 13 2 13H3C3.55228 13 4 12.5523 4 12V10C4 9.44772 3.55228 9 3 9Z" fill="#162F2C"/>
+<path id="Vector_2" d="M8 6H7C6.44772 6 6 6.44772 6 7V12C6 12.5523 6.44772 13 7 13H8C8.55228 13 9 12.5523 9 12V7C9 6.44772 8.55228 6 8 6Z" fill="#162F2C"/>
+<path id="Vector_3" d="M13 3H12C11.4477 3 11 3.44772 11 4V12C11 12.5523 11.4477 13 12 13H13C13.5523 13 14 12.5523 14 12V4C14 3.44772 13.5523 3 13 3Z" fill="#162F2C"/>
+<path id="Vector_4" d="M18 0H17C16.4477 0 16 0.447715 16 1V12C16 12.5523 16.4477 13 17 13H18C18.5523 13 19 12.5523 19 12V1C19 0.447715 18.5523 0 18 0Z" fill="#162F2C"/>
+</g>
+<path id="Vector_5" d="M25 5C30.3333 -0.333334 35.6667 -0.333334 41 5M28 8C31.3333 4.66667 34.6667 4.66667 38 8M32 11H34" stroke-width="2" stroke-linecap="round" stroke="#162F2C"/>
+<path id="Vector_6" d="M50 2H63C64.6569 2 66 3.34315 66 5V9C66 10.6569 64.6569 12 63 12H50C48.3431 12 47 10.6569 47 9V5C47 3.34315 48.3431 2 50 2Z" stroke="#162F2C"/>
+<path id="Vector_7" d="M63 4H50C49.4477 4 49 4.44772 49 5V9C49 9.55228 49.4477 10 50 10H63C63.5523 10 64 9.55228 64 9V5C64 4.44772 63.5523 4 63 4Z" fill="#162F2C"/>
+<g id="Vector_8">
+<path d="M68 5V9Z" fill="black"/>
+<path d="M68 5V9" stroke-width="2" stroke="#162F2C"/>
+</g>
+</g>
+</svg>

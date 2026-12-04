@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>GeoCare Mobile · Design Preview</title>
+<style>
+:root{--ink:#173b35;--quiet:#536861;--teal:#087f6a;--mint:#e9f6f0;--line:#ceddd6;--paper:#f7faf8;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+button,a,select{font:inherit}
+button{color:inherit;cursor:pointer}
+a{color:#076553;text-underline-offset:.2em}
+:focus-visible{outline:3px solid #086d59;outline-offset:4px}
+[hidden]{display:none!important}
+.shell{width:min(100% - 2rem,77rem);margin:auto}
+.masthead{background:var(--mint);border-bottom:1px solid var(--line);padding:clamp(1.4rem,4vw,3.5rem) 0}
+.masthead .shell{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.brand{font-size:.8rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:#076553}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.04;letter-spacing:-.045em;margin:.3rem 0 .65rem}
+h2{font-size:clamp(1.35rem,3vw,1.85rem);letter-spacing:-.025em}
+h3{line-height:1.3}
+.sub,.note,.meta{color:var(--quiet)}
+.nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+.nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+main{padding-block:1.4rem 3rem}
+#compare{scroll-margin-top:1rem}
+.section-intro{margin:.35rem 0 1rem}
+.filters{display:flex;gap:.45rem;flex-wrap:wrap;margin:1rem 0}
+.chip,.action{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .85rem;border:1px solid var(--line);border-radius:1rem;background:var(--white);font-weight:650}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.panel{padding-top:1rem;border-top:1px solid var(--line);margin-top:2rem}
+.group-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:1rem;margin-top:.85rem}
+.card,.compare-box{min-width:0;background:var(--white);border:1px solid var(--line);border-radius:1.1rem;overflow:hidden}
+.card-info,.compare-box{padding:1rem}
+.card-info p{margin-top:.45rem}
+.status{display:inline-block;margin-bottom:.45rem;padding:.12rem .55rem;border-radius:2rem;background:#fcf0d9;color:#674619;font-size:.82rem;font-weight:650}
+.meta{font-size:.9rem}
+.preview{display:grid;place-items:center;width:100%;min-height:44px;padding:.9rem;border:0;background:#edf4ef;border-radius:0;text-align:center}
+.preview:hover{background:#dcece3}
+.preview:focus-visible{outline-offset:-4px}
+.device{display:block;width:min(100%,13.4rem);padding:4px;background:#192923;border:1px solid #304c43;border-radius:clamp(.65rem,2.5vw,1.6rem);box-shadow:0 6px 14px #173b351c}
+.device img{display:block;width:100%;height:auto;aspect-ratio:auto 390/844;object-fit:contain;border-radius:inherit;background:#192923}
+.compare-tools{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:.85rem}
+select{max-width:100%;min-height:44px;padding:.45rem;border:1px solid var(--line);border-radius:.55rem;background:white;color:var(--ink)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.35rem,2vw,1rem);margin-top:.8rem}
+.pair figure{margin:0;min-width:0}
+.pair figcaption{margin-top:.45rem;overflow-wrap:anywhere;font-size:.9rem}
+.pair .preview{border-radius:.6rem;padding:clamp(.25rem,2vw,1rem)}
+.compare-box>p{margin-top:.55rem}
+dialog{width:min(94vw,40rem);max-height:94vh;padding:0;border:1px solid var(--line);border-radius:1rem;color:var(--ink);background:var(--white)}
+dialog::backdrop{background:#102923c9}
+.zoom-head{display:flex;align-items:center;justify-content:space-between;gap:.65rem;padding:.65rem 1rem;border-bottom:1px solid var(--line)}
+.zoom-head h2{font-size:1.1rem}
+.zoom-body{padding:.65rem 1rem;text-align:center}
+.zoom-body img{display:block;margin:auto;max-width:100%;max-height:74vh;width:auto;height:auto;object-fit:contain}
+.zoom-body a{display:inline-flex;align-items:center;min-height:44px;margin-top:.3rem}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="shell">
+<div><p class="brand">GeoCare Mobile</p><h1>Design Preview</h1><p class="sub">Bộ thiết kế Giai đoạn A để xem và phê duyệt.</p></div>
+<nav class="nav" aria-label="Tài liệu và đối chiếu"><a href="#compare">So sánh Figma</a><a href="../DESIGN-MAPPING.md">Bảng ánh xạ</a><a href="../COMPLETION-REPORT.md">Completion Report</a></nav>
+</div></header>
+<main class="shell">
+<section aria-labelledby="gallery-title">
+<h2 id="gallery-title">Bộ ảnh thiết kế</h2>
+<p class="section-intro note">Chọn nhóm để lọc. Chọn một ảnh để phóng to.</p>
+<div id="filters" class="filters" aria-label="Lọc theo nhóm"></div>
+<p id="result" class="meta" aria-live="polite"></p>
+<div id="gallery"></div>
+</section>
+<section id="compare" class="panel" aria-labelledby="compare-title">
+<h2 id="compare-title">Đối chiếu Figma và Mobile</h2>
+<p class="section-intro note">Bốn cặp ảnh lấy từ các màn đã chuyển đổi trong bảng ánh xạ.</p>
+<div class="compare-tools"><label for="pair-select">Chọn cặp ảnh</label><select id="pair-select"></select></div>
+<div id="comparison" class="compare-box"></div>
+</section>
+<noscript><p>Hãy bật JavaScript để dùng bộ lọc và trình xem ảnh.</p></noscript>
+</main>
+<dialog id="zoom" aria-labelledby="zoom-title">
+<div class="zoom-head"><h2 id="zoom-title"></h2><form method="dialog"><button class="action" autofocus>Đóng</button></form></div>
+<div class="zoom-body"><img id="zoom-image" alt=""><a id="zoom-original" target="_blank" rel="noopener">Mở PNG kích thước gốc</a></div>
+</dialog>
+<script>
+const screens = [
+    {
+        "name":  "Bản đồ",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/main/map.png",
+        "group":  "Map",
+        "note":  "Giữ bản đồ nền, marker và sheet. Bổ sung bộ lọc và điều hướng tab, dùng vùng mô phỏng.",
+        "match":  "Bố cục và nhận diện",
+        "type":  "Chuyển từ Figma",
+        "status":  "Chờ duyệt",
+        "purpose":  "Xem nhu cầu ở gần và lọc theo loại, mức độ hoặc khoảng cách."
+    },
+    {
+        "name":  "Tạo yêu cầu hỗ trợ",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/support-requests/create-support-request.png",
+        "group":  "Support Requests",
+        "note":  "Giữ sheet, trường mô tả, mức khẩn cấp và CTA coral. Hiển thị khu vực mô phỏng.",
+        "match":  "Bố cục và nhận diện",
+        "type":  "Chuyển từ Figma",
+        "status":  "Chờ duyệt",
+        "purpose":  "Mô tả nhu cầu, chọn mức khẩn cấp và gửi yêu cầu mô phỏng."
+    },
+    {
+        "name":  "Theo dõi hỗ trợ",
+        "frame":  "4:431 · Live dispatch",
+        "reference":  "references/figma/live-dispatch.png",
+        "image":  "mobile/coordination/live-dispatch.png",
+        "group":  "Coordination",
+        "note":  "Giữ tuyến, ETA, các bước, thẻ TNV và hai hành động liên hệ mô phỏng.",
+        "match":  "Bố cục và nhận diện",
+        "type":  "Chuyển từ Figma",
+        "status":  "Chờ duyệt",
+        "purpose":  "Xem tiến độ điều phối, thời gian dự kiến và tình nguyện viên đã nhận."
+    },
+    {
+        "name":  "Hoàn tất và đánh giá",
+        "frame":  "4:636 · Completion \u0026 rating",
+        "reference":  "references/figma/completion-rating.png",
+        "image":  "mobile/reviews/completion-rating.png",
+        "group":  "Reviews",
+        "note":  "Giữ dấu hoàn tất, sao hổ phách, nhận xét và lựa chọn bảo lãnh độc lập.",
+        "match":  "Bố cục và nhận diện",
+        "type":  "Chuyển từ Figma",
+        "status":  "Chờ duyệt",
+        "purpose":  "Chọn số sao, gửi nhận xét và xem lựa chọn bảo lãnh."
+    },
+    {
+        "name":  "Khởi động",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/auth/splash.png",
+        "group":  "Authentication",
+        "note":  "Khiên và wordmark; trạng thái khởi động.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Hiển thị nhận diện trong lúc ứng dụng khởi động."
+    },
+    {
+        "name":  "Onboarding 1 · Mục đích",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/auth/onboarding-01.png",
+        "group":  "Authentication",
+        "note":  "Minh họa khu phố và nhịp tiến trình.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Giới thiệu cách tìm sự hỗ trợ gần bạn."
+    },
+    {
+        "name":  "Onboarding 2 · Kết nối",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/auth/onboarding-02.png",
+        "group":  "Authentication",
+        "note":  "Kế thừa bản đồ và marker bằng minh họa.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Giới thiệu cách kết nối tình nguyện viên."
+    },
+    {
+        "name":  "Onboarding 3 · Mạng tin cậy",
+        "frame":  "4:636 · Completion \u0026 rating",
+        "reference":  "references/figma/completion-rating.png",
+        "image":  "mobile/auth/onboarding-03.png",
+        "group":  "Authentication",
+        "note":  "Kế thừa dấu khiên và ngôn ngữ cộng đồng.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Giới thiệu mạng lưới người dùng tin cậy."
+    },
+    {
+        "name":  "Đăng nhập",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/auth/login.png",
+        "group":  "Authentication",
+        "note":  "Trường hai loại định danh và mật khẩu, có đường tới đăng ký và quên mật khẩu.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Nhập email hoặc số điện thoại và mật khẩu."
+    },
+    {
+        "name":  "Đăng ký",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/auth/register.png",
+        "group":  "Authentication",
+        "note":  "Thêm form, điều khoản và đường đăng nhập. Cách gán vai trò chờ xác nhận.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Tạo tài khoản và xác nhận điều khoản sử dụng."
+    },
+    {
+        "name":  "Đăng ký · xác nhận chưa khớp",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/auth/register-validation.png",
+        "group":  "Authentication",
+        "note":  "Giữ form gốc và thêm lỗi ngay dưới trường xác nhận.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Báo lỗi khi mật khẩu xác nhận chưa khớp."
+    },
+    {
+        "name":  "Quên mật khẩu",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/auth/forgot-password.png",
+        "group":  "Authentication",
+        "note":  "Bước đầu của luồng mô phỏng.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Bắt đầu luồng khôi phục bằng thông tin liên hệ mô phỏng."
+    },
+    {
+        "name":  "Xác minh mã",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/auth/verify-code.png",
+        "group":  "Authentication",
+        "note":  "Bước thứ hai, ô mã minh họa.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Nhập mã minh họa để xác minh tài khoản."
+    },
+    {
+        "name":  "Đặt mật khẩu mới",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/auth/reset-password.png",
+        "group":  "Authentication",
+        "note":  "Hai trường mật khẩu và nút lưu.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Nhập và xác nhận mật khẩu mới."
+    },
+    {
+        "name":  "Đặt lại thành công",
+        "frame":  "4:636 · Completion \u0026 rating",
+        "reference":  "references/figma/completion-rating.png",
+        "image":  "mobile/auth/reset-success.png",
+        "group":  "Authentication",
+        "note":  "Kế thừa trạng thái thành công của Figma, quay về đăng nhập.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Xác nhận đặt lại thành công và quay về đăng nhập."
+    },
+    {
+        "name":  "Đăng nhập · lỗi nhập",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/auth/login-error.png",
+        "group":  "Authentication",
+        "note":  "Màu coral và văn bản chỉ rõ lỗi trường.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Báo thiếu mật khẩu tại trường cần sửa."
+    },
+    {
+        "name":  "Đăng nhập · đang gửi",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/auth/login-loading.png",
+        "group":  "Authentication",
+        "note":  "Nút tải có nhãn và dấu hiệu tiến trình.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Hiển thị tiến trình khi đang gửi yêu cầu đăng nhập."
+    },
+    {
+        "name":  "Trang chủ",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/main/home.png",
+        "group":  "Home",
+        "note":  "Kế thừa khiên, màu và nhóm hỗ trợ. Tách Home định hướng hành động khỏi tab bản đồ.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Chọn cần hỗ trợ hoặc muốn hỗ trợ và xem hoạt động gần đây."
+    },
+    {
+        "name":  "Thông báo",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/main/notifications.png",
+        "group":  "Notifications",
+        "note":  "Gom thông báo theo trạng thái đã đọc và chưa đọc.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Xem thông báo yêu cầu, điều phối, cộng đồng và đánh giá."
+    },
+    {
+        "name":  "Cá nhân",
+        "frame":  "4:431 · Live dispatch",
+        "reference":  "references/figma/live-dispatch.png",
+        "image":  "mobile/main/profile.png",
+        "group":  "Profile",
+        "note":  "Kế thừa thẻ xác thực và uy tín. Thêm thông tin hoạt động và đường dẫn hồ sơ.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Xem hồ sơ, uy tín, mức sẵn sàng và bán kính hoạt động."
+    },
+    {
+        "name":  "Cài đặt",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/main/settings.png",
+        "group":  "Settings",
+        "note":  "Nhóm tài khoản, quyền, bảo mật và đăng xuất.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Quản lý tài khoản, thông báo, quyền và bảo mật."
+    },
+    {
+        "name":  "Danh sách yêu cầu",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/support-requests/request-list.png",
+        "group":  "Support Requests",
+        "note":  "Thẻ mobile, tìm kiếm và phân tách Gần bạn/Của tôi.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Tìm yêu cầu gần bạn hoặc chuyển sang danh sách của mình."
+    },
+    {
+        "name":  "Bản đồ khi chưa bật vị trí",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/main/map-location-disabled.png",
+        "group":  "Map",
+        "note":  "Giữ bản đồ và sheet, thêm cách chọn khu vực thủ công.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Chọn khu vực thủ công khi chưa bật vị trí."
+    },
+    {
+        "name":  "Bản đồ khi không có yêu cầu",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/main/map-empty.png",
+        "group":  "Map",
+        "note":  "Giữ bộ lọc và cung cấp cách xóa bộ lọc.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Xóa bộ lọc khi chưa tìm thấy yêu cầu phù hợp."
+    },
+    {
+        "name":  "Thông báo trống",
+        "frame":  "4:2 · Home \u0026 map",
+        "reference":  "references/figma/home-map.png",
+        "image":  "mobile/main/notifications-empty.png",
+        "group":  "Notifications",
+        "note":  "Giữ tab và heading, minh họa trạng thái trống.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Nhận biết khi hộp thông báo chưa có nội dung."
+    },
+    {
+        "name":  "Component · điều khiển",
+        "frame":  "4:213 · Create support request",
+        "reference":  "references/figma/create-support-request.png",
+        "image":  "mobile/components/controls.png",
+        "group":  "Components",
+        "note":  "Mẫu hình ảnh nhóm điều khiển, thẻ, marker và trạng thái chọn.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Đối chiếu nút, trường nhập, điều hướng, marker và thẻ."
+    },
+    {
+        "name":  "Component · phản hồi",
+        "frame":  "4:636 · Completion \u0026 rating",
+        "reference":  "references/figma/completion-rating.png",
+        "image":  "mobile/components/feedback.png",
+        "group":  "Components",
+        "note":  "Mẫu sheet, modal, toast, alert, loading, skeleton, trống, lỗi, thành công và disabled.",
+        "match":  "Nhận diện và component",
+        "type":  "Thiết kế mới",
+        "status":  "Chờ duyệt",
+        "purpose":  "Đối chiếu sheet, cảnh báo và các trạng thái phản hồi."
+    }
+]
+const groups = ['Authentication', 'Home', 'Map', 'Support Requests', 'Coordination', 'Trust Network', 'Reviews', 'Notifications', 'Profile', 'Settings', 'Components']
+const gallery = document.querySelector('#gallery')
+const filters = document.querySelector('#filters')
+const result = document.querySelector('#result')
+const zoom = document.querySelector('#zoom')
+const zoomImage = document.querySelector('#zoom-image')
+const zoomOriginal = document.querySelector('#zoom-original')
+const zoomTitle = document.querySelector('#zoom-title')
+let openingButton
+
+function element(tag, className, text) {
+  const node = document.createElement(tag)
+  if (className) node.className = className
+  if (text) node.textContent = text
+  return node
+}
+
+function preview(path, label, eager = false) {
+  const button = element('button', 'preview')
+  button.type = 'button'
+  button.setAttribute('aria-label', 'Phóng to ' + label)
+  const frame = element('span', 'device')
+  const image = element('img')
+  image.alt = label
+  image.loading = eager ? 'eager' : 'lazy'
+  image.decoding = eager ? 'sync' : 'async'
+  image.src = '../' + path
+  image.addEventListener('error', () => {
+    frame.replaceChildren(element('span', 'status', 'Không tải được ảnh'))
+    button.disabled = true
+  }, {once: true})
+  frame.append(image)
+  button.append(frame)
+  button.addEventListener('click', () => {
+    openingButton = button
+    zoomTitle.textContent = label
+    zoomImage.alt = label
+    zoomImage.src = image.src
+    zoomOriginal.href = image.src
+    zoom.showModal()
+  })
+  return button
+}
+
+zoom.addEventListener('close', () => {
+  zoomImage.removeAttribute('src')
+  openingButton?.focus()
+})
+
+function createCard(screen, eager) {
+  const card = element('article', 'card')
+  const details = element('div', 'card-info')
+  details.append(
+    element('span', 'status', screen.status),
+    element('h3', '', screen.name),
+    element('p', '', screen.purpose),
+    element('p', 'meta', screen.type + ' · ' + screen.match)
+  )
+  const notes = element('details')
+  notes.append(element('summary', '', 'Kế thừa và điều chỉnh'), element('p', 'note', screen.note))
+  details.append(notes)
+  card.append(preview(screen.image, screen.name, eager), details)
+  return card
+}
+
+const sections = new Map()
+for (const group of groups) {
+  const entries = screens.filter(screen => screen.group === group)
+  const section = element('section', 'panel')
+  const heading = element('h2', '', group)
+  heading.id = 'group-' + group.toLowerCase().replaceAll(' ', '-')
+  section.setAttribute('aria-labelledby', heading.id)
+  section.append(heading)
+  if (entries.length) {
+    const grid = element('div', 'group-grid')
+    entries.forEach((screen, index) => {
+      grid.append(createCard(screen, group === 'Authentication' && index < 4))
+    })
+    section.append(grid)
+  } else {
+    section.append(element('p', 'section-intro note', 'Chưa có ảnh riêng. Màn danh sách, chi tiết và trạng thái bảo lãnh đang chờ thiết kế.'))
+  }
+  gallery.append(section)
+  sections.set(group, {section, count: entries.length})
+}
+
+function setFilter(group) {
+  for (const button of filters.querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(button.dataset.group === group))
+  }
+  for (const [name, entry] of sections) {
+    entry.section.hidden = group !== 'all' && name !== group
+  }
+  const count = group === 'all' ? screens.length : sections.get(group).count
+  result.textContent = count + ' / ' + screens.length + ' ảnh'
+}
+
+for (const group of ['all', ...groups]) {
+  const button = element('button', 'chip', group === 'all' ? 'Tất cả' : group)
+  button.type = 'button'
+  button.dataset.group = group
+  button.addEventListener('click', () => setFilter(group))
+  filters.append(button)
+}
+setFilter('all')
+
+const comparisons = screens.filter(screen => screen.type === 'Chuyển từ Figma')
+const pairSelect = document.querySelector('#pair-select')
+const comparison = document.querySelector('#comparison')
+
+function figure(path, caption) {
+  const item = element('figure')
+  item.append(preview(path, caption, true), element('figcaption', '', caption))
+  return item
+}
+
+function renderComparison() {
+  const screen = comparisons[pairSelect.selectedIndex]
+  const pair = element('div', 'pair')
+  pair.append(figure(screen.reference, 'Figma gốc · ' + screen.frame), figure(screen.image, 'Mobile · ' + screen.name))
+  comparison.replaceChildren(
+    element('h3', '', screen.name),
+    pair,
+    element('p', '', screen.note),
+    element('p', 'meta', screen.status + ' · ' + screen.match)
+  )
+}
+
+for (const screen of comparisons) {
+  pairSelect.append(element('option', '', screen.name))
+}
+pairSelect.addEventListener('change', renderComparison)
+renderComparison()
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+https://www.figma.com/design/xJlNSBGL22wHp2SIk1A8yo/s%C6%A1-%C4%91%E1%BB%93-thi%E1%BA%BFt-k%E1%BA%BF-fronted?node-id=0-1&t=BkB6SEnQ2MyuiDFT-1

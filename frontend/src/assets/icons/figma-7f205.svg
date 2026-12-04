@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="42" height="52" viewBox="0 0 42 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Your GPS location" clip-path="url(#clip0_0_35)">
+<path id="Vector" d="M21 51C21 51 1 29 1 21C1 15.6957 3.10714 10.6086 6.85786 6.85786C10.6086 3.10714 15.6957 1 21 1C26.3043 1 31.3914 3.10714 35.1421 6.85786C38.8929 10.6086 41 15.6957 41 21C41 29 21 51 21 51Z" fill="#ED654E" stroke-width="2" stroke="white"/>
+<path id="Vector_2" d="M21 29C25.4183 29 29 25.4183 29 21C29 16.5817 25.4183 13 21 13C16.5817 13 13 16.5817 13 21C13 25.4183 16.5817 29 21 29Z" fill="white"/>
+<path id="Vector_3" d="M21 24C22.6569 24 24 22.6569 24 21C24 19.3431 22.6569 18 21 18C19.3431 18 18 19.3431 18 21C18 22.6569 19.3431 24 21 24Z" fill="#ED654E"/>
+</g>
+<defs>
+<clipPath id="clip0_0_35">
+<rect width="42" height="52" fill="white"/>
+</clipPath>
+</defs>
+</svg>

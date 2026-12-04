@@ -1,0 +1,97 @@
+.workspace {
+  margin-inline: auto;
+  min-width: 0;
+}
+
+.requests-panel {
+  width: min(100%, 430px);
+  margin-inline: auto;
+  padding: 20px 16px 28px;
+}
+
+.requests-panel--secondary { display: none; }
+
+.requests-heading, .request-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.requests-heading h2 { margin: 0; font-size: 20px; }
+.requests-heading > span { color: var(--muted); font-size: 13px; }
+
+.requests-list {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.requests-list li {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.request-meta {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.request-stage {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.requests-list h3 { margin: 10px 0 6px; font-size: 16px; }
+.request-category, .request-address { margin-block: 4px; font-size: 13px; line-height: 1.45; }
+.request-address { color: var(--muted); }
+
+.request-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 8px;
+  padding-inline: 12px;
+  border-radius: 10px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+@media (min-width: 720px) {
+  .workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 393px) minmax(0, 360px);
+    align-items: start;
+    gap: 24px;
+    width: min(calc(100% - 32px), 777px);
+    padding-block: 24px;
+  }
+
+  .mobile-frame { width: 100%; }
+  .requests-panel { width: 100%; padding: 12px 0 0; }
+  .requests-panel--secondary { display: block; }
+}
+
+@media (min-width: 1100px) {
+  .workspace {
+    width: min(calc(100% - 64px), 998px);
+    grid-template-columns: 393px minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .requests-heading h2 { font-size: 24px; }
+  .requests-list li { padding: 20px; }
+}

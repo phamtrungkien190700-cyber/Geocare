@@ -1,0 +1,56 @@
+@font-face {
+  font-family: Inter;
+  src: url("../assets/fonts/inter-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #e8efeb;
+  color: var(--ink);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+button, input, textarea, select { font: inherit; color: inherit; }
+p { margin: 0; }
+button { border: 0; padding: 0; background: transparent; cursor: pointer; text-align: left; }
+button, a, select { touch-action: manipulation; }
+textarea { resize: none; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: -2px;
+}
+
+.mobile-frame {
+  position: relative;
+  width: min(100%, 430px);
+  margin-inline: auto;
+  overflow-x: clip;
+}
+
+.design-frame {
+  position: relative;
+  background: #202020;
+}
+
+.status-message:not(:empty), .dispatch-options {
+  position: absolute;
+  z-index: 2;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 13px;
+}
+
+.status-message:not(:empty) {
+  top: 193px;
+  left: 24px;
+  right: 24px;
+  pointer-events: none;
+  overflow-wrap: anywhere;
+}
+.dispatch-options { top: 116px; right: 20px; }

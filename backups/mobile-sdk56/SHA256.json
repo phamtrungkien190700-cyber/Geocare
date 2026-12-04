@@ -1,0 +1,78 @@
+﻿[
+    {
+        "path":  ".gitignore",
+        "sha256":  "DD9E652F4903211020A700D0994AF10E846A945256D1A401E626AC377D14E1AD"
+    },
+    {
+        "path":  "app.json",
+        "sha256":  "96EAAF41D976F6FF6BC8386F8511018A315466B84476455DBC74764F9E1A618D"
+    },
+    {
+        "path":  "App.tsx",
+        "sha256":  "87A925C10D752BACFA01C4B71D91D7A9F6304137240BEB1E40D3E8AA886FFFA0"
+    },
+    {
+        "path":  "index.ts",
+        "sha256":  "AC4606237E61D5761DBC2C698E27B4521F1E0DABF00C72C195F970C151905838"
+    },
+    {
+        "path":  "package-lock.json",
+        "sha256":  "D5A09039DCA411F5D23C7D2DFC0A768CACF955A3E607DFBC8C6789E992CC52C6"
+    },
+    {
+        "path":  "package.json",
+        "sha256":  "3B3E00A03048D07D51E6EAAEB2BFDB5FEA45E07B12B41E2C3438AF74CF831D2C"
+    },
+    {
+        "path":  "README.md",
+        "sha256":  "9C2CE8FA22EC66CC07632B9FEA73D968E92B82CC83929423BD67D306EA486E90"
+    },
+    {
+        "path":  "tsconfig.json",
+        "sha256":  "8AF02685E53014DBAEE95DC7B1A6BC76A5698CD4A39F7605510E5B5F2B264334"
+    },
+    {
+        "path":  "src\\account.tsx",
+        "sha256":  "795978C1FE0830FD70987D9092006BAD268AA18304E55B13C3B270CF07B7CFDE"
+    },
+    {
+        "path":  "src\\auth.tsx",
+        "sha256":  "6D451DDCC3D783FF701ADAAD04F52DE7D3FA2DC60E06395BCAA559B5E34BD452"
+    },
+    {
+        "path":  "src\\authModel.ts",
+        "sha256":  "24D24339329F656C4B2EEEF6F578458D15AEA74559F932EEB4319F4BA9E94385"
+    },
+    {
+        "path":  "src\\home.tsx",
+        "sha256":  "1A35F0E11E5C197EDE36A15B27F1A7D59220DB0060BBF9D0455E815D87051818"
+    },
+    {
+        "path":  "src\\MapArt.tsx",
+        "sha256":  "DD3EDCEFCC042D7401063BE754FCFB290F82C058B6DFC4B28CF69F1DC1B71D2C"
+    },
+    {
+        "path":  "src\\mock.ts",
+        "sha256":  "AA5D7EA3327EC33D64E6DBA38A0ED94A3B8FF273AF4CA9CDD696623534568E85"
+    },
+    {
+        "path":  "src\\requests.tsx",
+        "sha256":  "27D06E00F4B25A983F9C076196F59C3DD2DD6BBE8317AFE80339286BB9700586"
+    },
+    {
+        "path":  "src\\requestsModel.ts",
+        "sha256":  "9EB2C46458F166B55F0A6489029CF9CD4132FF75E9A4404DD102733E99FC04BD"
+    },
+    {
+        "path":  "src\\theme.ts",
+        "sha256":  "7DA9771314814685F77D0DFD770434CD55B1BAA0112B6A992F2DB1FBC4542005"
+    },
+    {
+        "path":  "src\\ui.tsx",
+        "sha256":  "8B21D1483EF4C6424D9B1A511E94CFC14569E05A2788964A4C4A53635CAA0590"
+    },
+    {
+        "path":  "tests\\models.test.mjs",
+        "sha256":  "67C83B074B7382359DB8E1F8BE02A2DD96DEA74357C636E954A99B517D5589A4"
+    }
+]

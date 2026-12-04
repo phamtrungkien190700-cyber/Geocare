@@ -1,0 +1,22 @@
+# Thông tin nhạy cảm
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+
+# Dependency
+node_modules/
+.venv/
+
+# Kết quả build và kiểm thử
+dist/
+build/
+out/
+.next/
+coverage/
+*.log
