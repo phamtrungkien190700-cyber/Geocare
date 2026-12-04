@@ -1,0 +1,9 @@
+{
+  "backup-global-audit-20261201-013008-547375": "backups/historical/backup-global-audit-20261201-013008-547375",
+  "backups/frontend-development-global-original": "backups/historical/frontend-development-global-original",
+  "backups/legacy-frontend-development": "backups/historical/legacy-frontend-development",
+  "backups/workspace-codex-archive": "backups/historical/workspace-codex-archive",
+  "backups/legacy-D-README.md": "backups/historical/legacy-D-README.md",
+  "FINAL-INTEGRITY-AUDIT.md": "reports/FINAL-INTEGRITY-AUDIT.md",
+  "POST-MIGRATION-AUDIT.md": "reports/POST-MIGRATION-AUDIT.md"
+}

@@ -1,0 +1,24 @@
+{
+  "skills": {
+    "backend-development/SKILL.md": "9ce08552f106cc95c22deff8a69d4ca5f85cc249218d49ef6923c3904eaa3633",
+    "backend-patterns/SKILL.md": "3dd0bf0b30efbc23303178e10a87c0776fbaae70013e82acda918c8894b82b8f",
+    "code-review/SKILL.md": "813b511a455027108fe6ce9027427f77f11f80d0f6368a15ee8853c22254e173",
+    "code-review-mattpocock/agents/openai.yaml": "3f72329747a916ac8ab2b4004490c79e1be6774a8a83e5b258d6ddc7e866abfe",
+    "code-review-mattpocock/SKILL.md": "fb4010587c5eeae112821b9fc2bdfed2588fbccadd206cb95d67b6377700553a",
+    "frontend-design/LICENSE.txt": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
+    "frontend-design/SKILL.md": "b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8",
+    "frontend-development/SKILL.md": "ef16d893a94cc0bfa21f35bfc0d0768082bbf963bda9816bf60d4b46c2b22c18",
+    "nodejs-backend-patterns/references/advanced-patterns.md": "7b6a51680e62c445c116b07f3bdd82d431f391da488b2fdf80fb19dffda28a70",
+    "nodejs-backend-patterns/references/details.md": "683e01d0131f7c8342fc946ceb125596321c5d0397ff43e5fa666c994b14cef0",
+    "nodejs-backend-patterns/SKILL.md": "dfbad2add507c3ac7a5e7a0dc3d755a0de547845aecf6f93efd1f6337672919a"
+  },
+  "agents": {
+    "developer.toml": "85d9316db807ecb44cd7e00abe60803a98b0c89a8e9de9ebb805591ee118eb20",
+    "planner.toml": "2cb689b96d2b642919010c1183947b768c05ee72e77c7c4aef76d222c64aa2b0",
+    "reviewer.toml": "12ed89cf61f9f8a16dc30968b4b5169ed8649960fa8b16c81f92b4896156fbec"
+  },
+  "default_files": {
+    "AGENTS.md": "2245fdfc4f85825ce5ca924fabf549be8d6e7dc6fa90743b9888b577aa9207c5",
+    "config.toml": "26bd71daddbc17072de9a50f637e16b4282ddf47194276b9acfab9a6a328226b"
+  }
+}

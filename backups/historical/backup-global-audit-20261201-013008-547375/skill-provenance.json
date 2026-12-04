@@ -1,0 +1,58 @@
+[
+  {
+    "skill": "backend-patterns",
+    "upstream": "https://github.com/affaan-m/ecc/tree/main/skills/backend-patterns",
+    "upstream_ref": "main",
+    "installed_upstream_commit": null,
+    "original_sha256": {
+      "SKILL.md": "9b983d0297a983110fdfda8dce55d19b750ca3e53ef155d75a3eff740d3874b8"
+    },
+    "global_sha256": {
+      "SKILL.md": "3af8ae50e0881f3ce28cd02700491688a9ca81462e723860c3a2e08c8afe1b4e"
+    }
+  },
+  {
+    "skill": "nodejs-backend-patterns",
+    "upstream": "https://github.com/wshobson/agents/tree/main/plugins/javascript-typescript/skills/nodejs-backend-patterns",
+    "upstream_ref": "main",
+    "installed_upstream_commit": null,
+    "original_sha256": {
+      "references/advanced-patterns.md": "efccf6ff4d63ec2a10e71117b2df5125c24925c343c3cb823080b6ce4e969d5c",
+      "references/details.md": "f9ddfab7ef6f3bbccd27de661bfcc30e7e8c90e46a0133bde229c463beb9014d",
+      "SKILL.md": "ca34c53fadceff0ae0d65c85106fd9234ec22f3b905b9b7689a1658d94bf3f61"
+    },
+    "global_sha256": {
+      "references/advanced-patterns.md": "7b6a51680e62c445c116b07f3bdd82d431f391da488b2fdf80fb19dffda28a70",
+      "references/details.md": "683e01d0131f7c8342fc946ceb125596321c5d0397ff43e5fa666c994b14cef0",
+      "SKILL.md": "dfbad2add507c3ac7a5e7a0dc3d755a0de547845aecf6f93efd1f6337672919a"
+    }
+  },
+  {
+    "skill": "frontend-design",
+    "upstream": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "upstream_ref": "main",
+    "installed_upstream_commit": null,
+    "original_sha256": {
+      "LICENSE.txt": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
+      "SKILL.md": "b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
+    },
+    "global_sha256": {
+      "LICENSE.txt": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
+      "SKILL.md": "b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
+    }
+  },
+  {
+    "skill": "code-review-mattpocock",
+    "upstream": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review",
+    "upstream_ref": "main",
+    "installed_upstream_commit": null,
+    "original_sha256": {
+      "agents/openai.yaml": "3f72329747a916ac8ab2b4004490c79e1be6774a8a83e5b258d6ddc7e866abfe",
+      "SKILL.md": "b6d037588eb8a9e90e24aeefd8bbaf4c2a709539dfefc05519c3fbfe0586360f"
+    },
+    "global_sha256": {
+      "agents/openai.yaml": "3f72329747a916ac8ab2b4004490c79e1be6774a8a83e5b258d6ddc7e866abfe",
+      "SKILL.md": "fb4010587c5eeae112821b9fc2bdfed2588fbccadd206cb95d67b6377700553a"
+    }
+  }
+]

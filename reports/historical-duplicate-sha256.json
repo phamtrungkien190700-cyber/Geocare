@@ -1,0 +1,65 @@
+{
+  "9ce08552f106cc95c22deff8a69d4ca5f85cc249218d49ef6923c3904eaa3633": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/original-user-skills/backend-development/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/backend-development/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/backend-development/SKILL.md",
+    "backups/historical/pre-centralization-20261201/skills/backend-development/SKILL.md"
+  ],
+  "813b511a455027108fe6ce9027427f77f11f80d0f6368a15ee8853c22254e173": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/original-user-skills/code-review/SKILL.md",
+    "backups/historical/pre-centralization-20261201/skills/code-review/SKILL.md"
+  ],
+  "dba105eb747c50f4f1ceeb4ebd9c82b728b7a8e32ddd7927747f0248446170a1": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/original-user-skills/frontend-development/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/frontend-development/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/frontend-development/SKILL.md",
+    "backups/historical/frontend-development-global-original/SKILL.md"
+  ],
+  "9b983d0297a983110fdfda8dce55d19b750ca3e53ef155d75a3eff740d3874b8": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/backend-patterns/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/backend-patterns/SKILL.md"
+  ],
+  "3f72329747a916ac8ab2b4004490c79e1be6774a8a83e5b258d6ddc7e866abfe": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/code-review-mattpocock/agents/openai.yaml",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/code-review-mattpocock/agents/openai.yaml",
+    "backups/historical/pre-centralization-20261201/skills/code-review-mattpocock/agents/openai.yaml"
+  ],
+  "b6d037588eb8a9e90e24aeefd8bbaf4c2a709539dfefc05519c3fbfe0586360f": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/code-review-mattpocock/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/code-review-mattpocock/SKILL.md"
+  ],
+  "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/frontend-design/LICENSE.txt",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/frontend-design/LICENSE.txt",
+    "backups/historical/pre-centralization-20261201/skills/frontend-design/LICENSE.txt"
+  ],
+  "b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/frontend-design/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/frontend-design/SKILL.md",
+    "backups/historical/pre-centralization-20261201/skills/frontend-design/SKILL.md"
+  ],
+  "efccf6ff4d63ec2a10e71117b2df5125c24925c343c3cb823080b6ce4e969d5c": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/nodejs-backend-patterns/references/advanced-patterns.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/nodejs-backend-patterns/references/advanced-patterns.md"
+  ],
+  "f9ddfab7ef6f3bbccd27de661bfcc30e7e8c90e46a0133bde229c463beb9014d": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/nodejs-backend-patterns/references/details.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/nodejs-backend-patterns/references/details.md"
+  ],
+  "ca34c53fadceff0ae0d65c85106fd9234ec22f3b905b9b7689a1658d94bf3f61": [
+    "backups/historical/backup-global-audit-20261201-013008-547375/retired-workspace-skills/nodejs-backend-patterns/SKILL.md",
+    "backups/historical/backup-global-audit-20261201-013008-547375/workspace-skills/nodejs-backend-patterns/SKILL.md"
+  ],
+  "85d9316db807ecb44cd7e00abe60803a98b0c89a8e9de9ebb805591ee118eb20": [
+    "backups/historical/pre-centralization-20261201/agents/developer.toml",
+    "backups/historical/workspace-codex-archive/agents/developer.toml"
+  ],
+  "2cb689b96d2b642919010c1183947b768c05ee72e77c7c4aef76d222c64aa2b0": [
+    "backups/historical/pre-centralization-20261201/agents/planner.toml",
+    "backups/historical/workspace-codex-archive/agents/planner.toml"
+  ],
+  "12ed89cf61f9f8a16dc30968b4b5169ed8649960fa8b16c81f92b4896156fbec": [
+    "backups/historical/pre-centralization-20261201/agents/reviewer.toml",
+    "backups/historical/workspace-codex-archive/agents/reviewer.toml"
+  ]
+}
