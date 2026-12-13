@@ -6,7 +6,9 @@ GeoCare là hệ thống an sinh xã hội dùng định vị và mạng lưới
 
 | Đường dẫn | Vai trò |
 | --- | --- |
-| `frontend/` | Phần giao diện của dự án. |
+| `frontend/` | Ứng dụng Web React/Vite hiện có. |
+| `mobile/` | Ứng dụng Mobile React Native/Expo hiện có. |
+| `server/` | Backend JavaScript/Express, cài và chạy độc lập. |
 | `frontend/public/` | Tài nguyên tĩnh công khai. |
 | `frontend/src/` | Nơi đặt mã nguồn Frontend trong giai đoạn triển khai. |
 | `frontend/src/assets/` | Tài nguyên do mã nguồn Frontend sử dụng. |
@@ -37,18 +39,38 @@ GeoCare là hệ thống an sinh xã hội dùng định vị và mạng lưới
 | `frontend/src/constants/` | Hằng số dùng chung. |
 | `frontend/src/types/` | Định nghĩa kiểu dữ liệu dùng chung. |
 | `frontend/src/styles/` | Kiểu trình bày dùng chung. |
-| `backend/` | Dành cho Backend ở giai đoạn sau. |
-| `database/` | Dành cho triển khai cơ sở dữ liệu ở giai đoạn sau. |
+| `database/` | Điểm đặt SQL schema, seed và migration sau khi DDL chính thức được duyệt. |
 | `docs/` | Tài liệu dự án. |
 | `docs/requirements/` | Tài liệu yêu cầu và báo cáo. |
-| `docs/diagrams/` | Sơ đồ thực thể liên kết và sơ đồ hệ thống. |
-| `docs/database/` | Lược đồ quan hệ và tài liệu thiết kế cơ sở dữ liệu. |
+| `docs/Lược đồ quan hệ - liên kết/` | Sơ đồ và tài liệu phụ thuộc hàm, khóa của GeoCare. |
 | `docs/design/` | Tài liệu UI/UX và thiết kế giao diện trong tương lai. |
-| `tests/` | Dành cho kiểm thử trong các giai đoạn sau. |
+| `server/tests/` | Kiểm thử HTTP cho nền tảng Backend. |
 
 ## Thứ tự phát triển
 
-Frontend hiện có bốn màn hình từ [thiết kế Figma GeoCare](https://www.figma.com/design/xJlNSBGL22wHp2SIk1A8yo?node-id=0-1). Luồng mô phỏng đi từ trang chủ và bản đồ đến tạo yêu cầu, điều phối và đánh giá. Backend và cơ sở dữ liệu dành cho các giai đoạn sau theo yêu cầu riêng.
+Frontend hiện có bốn màn hình từ [thiết kế Figma GeoCare](https://www.figma.com/design/xJlNSBGL22wHp2SIk1A8yo?node-id=0-1). Luồng mô phỏng đi từ trang chủ và bản đồ đến tạo yêu cầu, điều phối và đánh giá. Backend hiện cung cấp hai health endpoint. Tích hợp ứng dụng khách được triển khai theo [roadmap](docs/ROADMAP.md). Kết quả triển khai và kiểm thử nằm trong [báo cáo hoàn thành](docs/BACKEND-COMPLETION-REPORT.md).
+
+## Chạy Backend
+
+Từ thư mục dự án `projects/GeoCare`, dùng Node.js 20 trở lên và PowerShell.
+
+```powershell
+cd server
+npm ci
+if (!(Test-Path -LiteralPath '.env')) {
+  Copy-Item -LiteralPath '.env.example' -Destination '.env'
+}
+npm run dev
+```
+
+Chỉ tạo `.env` nếu chưa có. Điền thông tin MySQL của môi trường trong tệp cục bộ này nếu cần kiểm tra kết nối. Mặc định server chạy tại `http://127.0.0.1:3000`. Dùng `npm start` để chạy không theo dõi thay đổi và `npm test` để chạy kiểm thử HTTP.
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:3000/api/health
+Invoke-RestMethod http://127.0.0.1:3000/api/health/database
+```
+
+Endpoint đầu kiểm tra tiến trình Backend. Endpoint database trả `503` khi chưa có cấu hình kết nối hoặc MySQL không sẵn sàng. Xem [API](docs/API.md) và [kiến trúc](docs/ARCHITECTURE.md).
 
 ## Công nghệ Frontend
 
@@ -71,8 +93,8 @@ Dùng `npm run typecheck` để kiểm tra TypeScript, `npm run build` để t�
 
 ## Quyết định chờ xác nhận
 
-- Nền tảng Backend, hợp đồng API và cơ chế xác thực.
-- Hệ quản trị cơ sở dữ liệu, giải pháp bản đồ và định vị.
+- Hợp đồng API nghiệp vụ và cơ chế xác thực.
+- Cấu hình triển khai MySQL, DDL chính thức, bản đồ và định vị.
 - Cách đối chiếu báo cáo với sơ đồ và lược đồ quan hệ trước khi triển khai dữ liệu. Báo cáo mô tả bảy thực thể và gắn thông tin hỗ trợ với địa chỉ. Sơ đồ và lược đồ thể hiện tám quan hệ, gồm bảo lãnh tin cậy, và lược đồ lưu tọa độ cùng địa chỉ sự vụ trực tiếp trong yêu cầu hỗ trợ.
 
-Tài liệu nguồn được cung cấp nằm tại thư mục cha `projects/`.
+Tài liệu nguồn hiện có nằm trong [thư mục lược đồ](<docs/Lược đồ quan hệ - liên kết/>).

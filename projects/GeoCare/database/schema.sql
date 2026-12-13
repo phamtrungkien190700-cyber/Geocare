@@ -1,0 +1,3 @@
+-- TODO: Add the approved GeoCare MySQL DDL.
+-- Source documents are under docs/Lược đồ quan hệ - liên kết/.
+-- This file is a placeholder and intentionally contains no SQL statements.

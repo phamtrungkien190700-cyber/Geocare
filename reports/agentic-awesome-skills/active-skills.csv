@@ -1,0 +1,53 @@
+﻿cwd,name,scope,path,enabled
+C:\Users\ADMIN\Downloads\C++ project\Geocare,backend-development,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\backend-development\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,backend-patterns,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\backend-patterns\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,code-review,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\code-review\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,code-review-mattpocock,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\code-review-mattpocock\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,computer-use:computer-use,user,C:\Users\ADMIN\.codex\plugins\cache\openai-bundled\computer-use\26.1120.50957\skills\computer-use\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,documents:documents,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\documents\26.1123.11515\skills\documents\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,frontend-design,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\frontend-design\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,frontend-development,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\frontend-development\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,image-to-code,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\image-to-code\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,imagegen-frontend-mobile,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\imagegen-frontend-mobile\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,imagegen-frontend-web,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\imagegen-frontend-web\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,nodejs-backend-patterns,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\nodejs-backend-patterns\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,pdf:pdf,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\pdf\26.1123.11515\skills\pdf\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,presentations:Presentations,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\presentations\26.1123.11515\skills\presentations\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,spreadsheets:Spreadsheets,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\spreadsheets\26.1123.11515\skills\spreadsheets\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,spreadsheets:excel-live-control,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\spreadsheets\26.1123.11515\skills\excel-live-control\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,template-creator:template-creator,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\template-creator\26.1123.11515\skills\template-creator\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,unslop-anything,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\unslop-anything\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,visualize:visualize,user,C:\Users\ADMIN\.codex\plugins\cache\openai-bundled\visualize\1.0.114\skills\visualize\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,create-statusline,system,C:\Users\ADMIN\.codex\skills\.system\create-statusline\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,imagegen,system,C:\Users\ADMIN\.codex\skills\.system\imagegen\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,openai-docs,system,C:\Users\ADMIN\.codex\skills\.system\openai-docs\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,review-agent,system,C:\Users\ADMIN\.codex\skills\.system\review-agent\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,skill-creator,system,C:\Users\ADMIN\.codex\skills\.system\skill-creator\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare,skill-installer,system,C:\Users\ADMIN\.codex\skills\.system\skill-installer\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,fixing-accessibility,repo,C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare\.agents\skills\fixing-accessibility\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,react-native-skills,repo,C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare\.agents\skills\react-native-skills\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,backend-development,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\backend-development\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,backend-patterns,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\backend-patterns\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,code-review,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\code-review\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,code-review-mattpocock,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\code-review-mattpocock\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,computer-use:computer-use,user,C:\Users\ADMIN\.codex\plugins\cache\openai-bundled\computer-use\26.1120.50957\skills\computer-use\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,documents:documents,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\documents\26.1123.11515\skills\documents\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,frontend-design,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\frontend-design\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,frontend-development,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\frontend-development\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,image-to-code,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\image-to-code\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,imagegen-frontend-mobile,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\imagegen-frontend-mobile\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,imagegen-frontend-web,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\imagegen-frontend-web\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,nodejs-backend-patterns,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\nodejs-backend-patterns\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,pdf:pdf,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\pdf\26.1123.11515\skills\pdf\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,presentations:Presentations,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\presentations\26.1123.11515\skills\presentations\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,spreadsheets:Spreadsheets,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\spreadsheets\26.1123.11515\skills\spreadsheets\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,spreadsheets:excel-live-control,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\spreadsheets\26.1123.11515\skills\excel-live-control\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,template-creator:template-creator,user,C:\Users\ADMIN\.codex\plugins\cache\openai-primary-runtime\template-creator\26.1123.11515\skills\template-creator\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,unslop-anything,user,C:\Users\ADMIN\Downloads\C++ project\Geocare\global\skills\unslop-anything\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,visualize:visualize,user,C:\Users\ADMIN\.codex\plugins\cache\openai-bundled\visualize\1.0.114\skills\visualize\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,create-statusline,system,C:\Users\ADMIN\.codex\skills\.system\create-statusline\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,imagegen,system,C:\Users\ADMIN\.codex\skills\.system\imagegen\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,openai-docs,system,C:\Users\ADMIN\.codex\skills\.system\openai-docs\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,review-agent,system,C:\Users\ADMIN\.codex\skills\.system\review-agent\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,skill-creator,system,C:\Users\ADMIN\.codex\skills\.system\skill-creator\SKILL.md,True
+C:\Users\ADMIN\Downloads\C++ project\Geocare\projects\GeoCare,skill-installer,system,C:\Users\ADMIN\.codex\skills\.system\skill-installer\SKILL.md,True

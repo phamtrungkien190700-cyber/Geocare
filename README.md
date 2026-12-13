@@ -6,12 +6,15 @@ Workspace quản lý chứa dữ liệu Global trong `global/`, project riêng t
 |---|---|
 | Global Skills | `global/skills/<tên>/SKILL.md` |
 | Global Agents | `global/agents/<tên>.toml` |
+| Automatic Skill Discovery | [AGENTS.md](AGENTS.md) |
+| Thư viện AAS | [global/skill-library/aas/](global/skill-library/aas/README.md) |
+| Project Skills GeoCare | `projects/GeoCare/.agents/skills/` |
 | Quy tắc Global | `$HOME\.codex\AGENTS.md` |
 | Cấu hình Global | `$HOME\.codex\config.toml` |
 | Backup và rollback | [backups/README.md](backups/README.md) |
 | Hiện trạng và kiểm thử | [CENTRALIZED-WORKSPACE-AUDIT.md](reports/CENTRALIZED-WORKSPACE-AUDIT.md) |
 
-Codex dùng hồ sơ Windows mặc định. Hai đường dẫn Windows đọc qua junction là `$HOME\.agents\skills` → `Codex\global\skills` và `$HOME\.codex\agents` → `Codex\global\agents`. Hai tệp Global ở hồ sơ Windows là bản chính tại vị trí mặc định. System skills và dữ liệu tài khoản vẫn thuộc hồ sơ Windows.
+Codex dùng hồ sơ Windows mặc định. Hai junction `$HOME\.agents\skills` và `$HOME\.codex\agents` lần lượt trỏ tới `global/skills` và `global/agents` trong workspace này. AAS là catalog chung để tra cứu theo nhu cầu. Chỉ hai skill đã chọn cho GeoCare nằm trong cây nạp của dự án. [Báo cáo chuyển đổi và rollback](reports/agentic-awesome-skills/COMPLETION-REPORT.md)
 
 ## Thêm skill hoặc agent
 

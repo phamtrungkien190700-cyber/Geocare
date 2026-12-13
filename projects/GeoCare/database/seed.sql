@@ -1,0 +1,2 @@
+-- TODO: Add approved synthetic fixtures after the initial migration exists.
+-- This file is a placeholder and intentionally contains no SQL statements.

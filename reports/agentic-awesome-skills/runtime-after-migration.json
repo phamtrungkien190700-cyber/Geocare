@@ -1,0 +1,326 @@
+[
+  {
+    "cwd": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare",
+    "skills": [
+      {
+        "name": "backend-development",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\backend-development\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "backend-patterns",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\backend-patterns\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "code-review",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\code-review\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "code-review-mattpocock",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\code-review-mattpocock\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "computer-use:computer-use",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-bundled\\computer-use\\26.1120.50957\\skills\\computer-use\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "documents:documents",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1123.11515\\skills\\documents\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "frontend-design",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\frontend-design\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "frontend-development",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\frontend-development\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "image-to-code",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\image-to-code\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "imagegen-frontend-mobile",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\imagegen-frontend-mobile\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "imagegen-frontend-web",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\imagegen-frontend-web\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "nodejs-backend-patterns",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\nodejs-backend-patterns\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "pdf:pdf",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.1123.11515\\skills\\pdf\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "presentations:Presentations",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.1123.11515\\skills\\presentations\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "spreadsheets:Spreadsheets",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1123.11515\\skills\\spreadsheets\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "spreadsheets:excel-live-control",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1123.11515\\skills\\excel-live-control\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "template-creator:template-creator",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\template-creator\\26.1123.11515\\skills\\template-creator\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "unslop-anything",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\unslop-anything\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "visualize:visualize",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.114\\skills\\visualize\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "create-statusline",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\create-statusline\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "imagegen",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\imagegen\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "openai-docs",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\openai-docs\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "review-agent",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\review-agent\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "skill-creator",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\skill-creator\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "skill-installer",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\skill-installer\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "cwd": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\projects\\GeoCare",
+    "skills": [
+      {
+        "name": "fixing-accessibility",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\projects\\GeoCare\\.agents\\skills\\fixing-accessibility\\SKILL.md",
+        "scope": "repo",
+        "enabled": true
+      },
+      {
+        "name": "react-native-skills",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\projects\\GeoCare\\.agents\\skills\\react-native-skills\\SKILL.md",
+        "scope": "repo",
+        "enabled": true
+      },
+      {
+        "name": "backend-development",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\backend-development\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "backend-patterns",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\backend-patterns\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "code-review",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\code-review\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "code-review-mattpocock",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\code-review-mattpocock\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "computer-use:computer-use",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-bundled\\computer-use\\26.1120.50957\\skills\\computer-use\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "documents:documents",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1123.11515\\skills\\documents\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "frontend-design",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\frontend-design\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "frontend-development",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\frontend-development\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "image-to-code",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\image-to-code\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "imagegen-frontend-mobile",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\imagegen-frontend-mobile\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "imagegen-frontend-web",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\imagegen-frontend-web\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "nodejs-backend-patterns",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\nodejs-backend-patterns\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "pdf:pdf",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.1123.11515\\skills\\pdf\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "presentations:Presentations",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.1123.11515\\skills\\presentations\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "spreadsheets:Spreadsheets",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1123.11515\\skills\\spreadsheets\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "spreadsheets:excel-live-control",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1123.11515\\skills\\excel-live-control\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "template-creator:template-creator",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-primary-runtime\\template-creator\\26.1123.11515\\skills\\template-creator\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "unslop-anything",
+        "path": "C:\\Users\\ADMIN\\Downloads\\C++ project\\Geocare\\global\\skills\\unslop-anything\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "visualize:visualize",
+        "path": "C:\\Users\\ADMIN\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.114\\skills\\visualize\\SKILL.md",
+        "scope": "user",
+        "enabled": true
+      },
+      {
+        "name": "create-statusline",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\create-statusline\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "imagegen",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\imagegen\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "openai-docs",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\openai-docs\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "review-agent",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\review-agent\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "skill-creator",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\skill-creator\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      },
+      {
+        "name": "skill-installer",
+        "path": "C:\\Users\\ADMIN\\.codex\\skills\\.system\\skill-installer\\SKILL.md",
+        "scope": "system",
+        "enabled": true
+      }
+    ],
+    "errors": []
+  }
+]

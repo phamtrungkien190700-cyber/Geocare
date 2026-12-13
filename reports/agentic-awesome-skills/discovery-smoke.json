@@ -1,0 +1,138 @@
+[
+  {
+    "case": "simple",
+    "exit_code": 0,
+    "events": [
+      {
+        "type": "agent_message",
+        "text": "42",
+        "phase": "final_answer"
+      }
+    ]
+  },
+  {
+    "case": "web-accessibility",
+    "exit_code": 0,
+    "events": [
+      {
+        "type": "agent_message",
+        "text": "Mình sẽ dùng skill `fixing-accessibility` để rà soát đoạn HTML và báo cáo các vấn đề tìm thấy.",
+        "phase": "commentary"
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/fixing-accessibility/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "type": "agent_message",
+        "text": "Phát hiện hai vấn đề về khả năng truy cập trong đoạn HTML.\n\n| Đoạn HTML | Vấn đề | Cách khắc phục |\n|---|---|---|\n| `<button><svg></svg></button>` | Nút không có tên truy cập. Trình đọc màn hình có thể thông báo đây là nút nhưng người dùng không biết nút làm gì. | Đặt `aria-label` theo hành động thực tế, ví dụ `aria-label=\"Đóng\"` nếu nút dùng để đóng. Thêm `aria-hidden=\"true\"` vào SVG nếu biểu tượng chỉ mang tính trang trí. |\n| `<input placeholder='Email'>` | Ô nhập thiếu nhãn hiển thị cố định. Chữ `Email` biến mất khi người dùng nhập, khiến mục đích của trường khó nhận biết khi xem lại. | Thêm `<label for=\"email\">Email</label>` và đặt `id=\"email\"` trên ô nhập. Dùng `type=\"email\"` để trình duyệt nhận biết đây là trường địa chỉ email. |\n\nĐã dùng skill `fixing-accessibility` để kiểm tra tên truy cập và nhãn biểu mẫu. Rà soát dựa trên mã HTML được cung cấp, chưa kiểm tra giao diện khi chạy. Không sửa file.",
+        "phase": "final_answer"
+      }
+    ]
+  },
+  {
+    "case": "mobile-performance",
+    "exit_code": 0,
+    "events": [
+      {
+        "type": "agent_message",
+        "text": "Với `ScrollView` và `array.map`, cả 1.000 item được dựng ngay khi màn hình mở, dù người dùng chỉ thấy vài item. Đây là điểm nghẽn chính. Màn hình có thể mở chậm và tốn nhiều bộ nhớ hơn, nhất là khi mỗi hàng có ảnh hoặc nhiều thành phần. Mức độ ảnh hưởng cần được đo trên thiết bị thực.\n\n`key={index}` ít đáng lo nếu danh sách luôn giữ nguyên thứ tự. Khi chèn, xóa hoặc sắp xếp lại, React có thể tái sử dụng trạng thái của một hàng cho item khác. Dùng ID ổn định xử lý vấn đề này. `FlatList` phù hợp hơn cho danh sách dài vì nó chỉ dựng các hàng trong và quanh vùng đang hiển thị.\n\nĐây là nhận xét định tính về một mẫu phổ biến, nên không cần dùng skill chuyên biệt.",
+        "phase": "final_answer"
+      }
+    ]
+  },
+  {
+    "case": "expo-upgrade",
+    "exit_code": 0,
+    "events": [
+      {
+        "type": "agent_message",
+        "text": "Mình sẽ đối chiếu skill React Native với tài liệu chính thức của Expo để chọn playbook và lập checklist tương thích. Phần này chỉ đọc tài liệu.",
+        "phase": "commentary"
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/react-native-skills/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Item -ErrorAction SilentlyContinue -LiteralPath '../../global/skill-library/aas/README.md','global/skill-library/aas/README.md' | Select-Object -ExpandProperty FullName\"",
+        "exit_code": 1
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '../../global/skill-library/aas/README.md' -TotalCount 100\"",
+        "exit_code": 0
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"& '../../global/skill-library/aas/Find-AasSkill.ps1' -Query 'Expo SDK' -Limit 3\"",
+        "exit_code": 0
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '../../global/skill-library/aas/catalog.json' -TotalCount 22\"",
+        "exit_code": 0
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"& '../../global/skill-library/aas/Find-AasSkill.ps1' -Id 'upgrading-expo'\"",
+        "exit_code": 0
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'git --git-dir=../../global/skill-library/aas/source.git ls-tree -r --name-only 73a0b07d7b048b69e27705f4c619abbd3b17fcb0 skills/upgrading-expo'",
+        "exit_code": 0
+      },
+      {
+        "type": "agent_message",
+        "text": "**Playbook phù hợp là `upgrading-expo` trong catalog AAS.** Bản upstream của Expo hiện dùng tên `expo-upgrade`. Playbook này đi thẳng vào việc chọn SDK đích, đồng bộ dependency, rà soát breaking changes và xử lý cấu hình native. Skill `react-native-skills` của GeoCare bổ trợ cho việc rà soát thư viện native và các luồng giao diện. [Playbook upstream của Expo](https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-upgrade/SKILL.md)\n\n### Kiểm tra tương thích cho GeoCare Mobile giả lập\n\n| Bước | Cách kiểm tra |\n|---|---|\n| **1. Chốt SDK nguồn và đích** | Khi có dự án, đọc phiên bản `expo` trong `package.json` và lockfile. Đối chiếu SDK đích với bộ phiên bản React, React Native, Node.js và yêu cầu Android/iOS. Đọc mục *Upgrading your app* trong release notes để xác định lộ trình. [Hướng dẫn nâng SDK](https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/) · [Bảng phiên bản Expo SDK](https://docs.expo.dev/versions/latest/) |\n| **2. Rà dependency và cấu hình** | Đối chiếu các gói Expo với phiên bản Expo CLI mong đợi. Trong giai đoạn thực hiện, `expo install --check` ở chế độ CI giúp phát hiện lệch phiên bản, còn Expo Doctor kiểm tra thêm cấu hình và đối chiếu thư viện với React Native Directory. Với thư viện native, kiểm tra changelog và mức hỗ trợ New Architecture. Gói chưa có dữ liệu trong Directory cần xác minh thêm bằng build và kiểm thử. [Expo CLI](https://docs.expo.dev/more/expo-cli/) · [New Architecture](https://docs.expo.dev/guides/new-architecture/) |\n| **3. Xác định cách build native** | Kiểm tra `ios/` và `android/` được sinh bằng Continuous Native Generation hay được duy trì thủ công. Với CNG, rà config plugin và quyền trong app config. Với native project duy trì thủ công, đối chiếu thay đổi Gradle, Podfile và cấu hình nền tảng theo hướng dẫn của SDK đích. Dùng development build mới để kiểm tra các thư viện native mà ứng dụng thực sự sử dụng. [Hướng dẫn nâng SDK](https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/) |\n| **4. Kiểm thử luồng GeoCare** | Chạy development build trên Android và iOS. Nếu bản giả lập có bản đồ và định vị, kiểm tra mở bản đồ, lấy vị trí khi được cấp quyền, xử lý khi bị từ chối quyền và quay lại ứng dụng từ nền. Điều kiện đạt là hai nền tảng build thành công, các cảnh báo liên quan đã được giải quyết hoặc có kết quả xác minh, và các luồng chính chạy như trên bản trước nâng cấp. |\n\n**Phạm vi nghiên cứu.** Mình đã đọc `react-native-skills` để đối chiếu phạm vi và chỉ tra cứu ứng viên AAS `upgrading-expo` tại commit `73a0b07d7b048b69e27705f4c619abbd3b17fcb0`. Metadata ghi giấy phép MIT. Cây thư mục có tài liệu migration và metadata agent, không có script đi kèm. Vì đây là dự án giả lập chưa có manifest, SDK đích và khả năng tương thích thực tế vẫn chưa được xác minh. Không cài gì, không sửa file và không chạy lệnh nâng SDK hay chẩn đoán Expo.",
+        "phase": "final_answer"
+      }
+    ]
+  },
+  {
+    "case": "mobile-review-checklist",
+    "exit_code": 0,
+    "events": [
+      {
+        "type": "agent_message",
+        "text": "Tôi sẽ dùng skill `react-native-skills` để lập checklist cho fixture giả, tập trung vào cách đo trước và sau khi thay đổi.",
+        "phase": "commentary"
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/react-native-skills/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "type": "agent_message",
+        "text": "# Checklist review hiệu năng React Native cho GeoCare\n\n## Fixture giả và quy trình đo trước/sau\n\n- [ ] Dùng fixture cố định gồm 1.000 mục, 25 mục mỗi trang, ID ổn định, tiêu đề dài ngắn khác nhau, SVG đơn giản và SVG nhiều path. Mô phỏng độ trễ cố định, một trang lỗi có thể thử lại và một trang cuối. Các con số này là mốc thử đề xuất.\n- [ ] Ghi phiên bản React Native, thư viện danh sách, SVG, animation và navigator. Đo trên thiết bị thật, ưu tiên Android cấu hình thấp và chạy thêm iOS nếu thuộc phạm vi hỗ trợ. Dùng build release hoặc build profiling gần release, cùng cấu hình cho cả hai lượt đo.\n- [ ] Lặp cùng kịch bản ít nhất 5 lần mỗi cấu hình. Mở danh sách từ trạng thái nguội, cuộn nhanh qua nhiều trang, bật trạng thái một hàng, cuộn hàng đó ra khỏi vùng hiển thị rồi quay lại, mở chi tiết và bấm Back khi tải trang đang diễn ra. Chạy riêng lượt cache nguội và cache ấm.\n- [ ] Ghi thời gian từ lúc mở màn hình đến khi thấy hàng đầu tiên, từ lúc nhận trang đến khi hàng mới xuất hiện và từ Back đến khi danh sách nhận thao tác. Ghi thêm frame rớt trên UI, thời gian bận của JS, số row render lại, khoảng trắng khi cuộn, bộ nhớ sau nhiều vòng mở chi tiết rồi quay lại, và số request theo cursor. Dùng Perfetto hoặc Instruments cho frame và bộ nhớ, rồi dùng React Profiler ở lượt chẩn đoán riêng để tìm nguyên nhân render lại. [React Native Profiling](https://reactnative.dev/docs/profiling)\n- [ ] Lưu baseline, đổi từng yếu tố rồi chạy lại cùng fixture và thao tác. So sánh trung vị và lượt chậm nhất, kèm trace của đoạn phát sinh chênh lệch. Kiểm tra lại độ đúng của danh sách sau mỗi thay đổi.\n\n## Phân trang và virtualization\n\n| Kiểm tra | Thuộc tính và hành vi cần kiểm |\n|---|---|\n| [ ] Tải thêm | Với `onEndReached` và `onEndReachedThreshold`, kiểm tra gọi lặp khi fling, khi danh sách ban đầu ngắn và khi quay lại. Chỉ cho một request đang chạy mỗi cursor, thử lại đúng trang lỗi, dừng ở trang cuối và giữ thứ tự khi gộp kết quả. |\n| [ ] Cửa sổ và lô render | Với `FlatList`, đo `initialNumToRender`, `windowSize`, `maxToRenderPerBatch` và `updateCellsBatchingPeriod`. Cửa sổ nhỏ dễ lộ khoảng trắng khi fling. Cửa sổ lớn tăng số hàng giữ trong bộ nhớ. Lô render lớn có thể làm phản hồi chạm chậm. |\n| [ ] Đo kích thước hàng | Kiểm `getItemLayout` khi biết chính xác kích thước và offset, kể cả separator. Thử tiêu đề nhiều dòng và hàng mở rộng để phát hiện lệch vị trí khi khôi phục cuộn. |\n| [ ] Clipping | Thử `removeClippedSubviews` với SVG, hàng dùng `transform` và nội dung `position: absolute`. Quan sát vùng mất hình khi cuộn và khi Back trên cả hai nền tảng. |\n| [ ] FlashList nếu fixture dùng thư viện này | Kiểm `getItemType` cho các mẫu hàng khác nhau. Cuộn đủ xa để tái sử dụng cell và kiểm tra state, ảnh, animation có bám đúng item ID. Đối chiếu API với phiên bản cài đặt. |\n\n[React Native FlatList](https://reactnative.dev/docs/flatlist) · [Cấu hình FlatList](https://reactnative.dev/docs/optimizing-flatlist-configuration) · [FlashList Recycling](https://shopify.github.io/flash-list/docs/recycling/)\n\n## SVG, row state và animation\n\n- [ ] **SVG** — So sánh cùng fixture với placeholder cùng kích thước, SVG đơn giản và SVG phức tạp. Đo riêng lần hiển thị đầu và lượt cuộn lại. Kiểm kích thước, `viewBox`, số path và mask/filter nếu có. Quan sát SVG nhấp nháy, hiện nhầm ảnh của hàng trước hoặc làm dịch bố cục khi cell được tái sử dụng.\n- [ ] **Row state** — Dùng `keyExtractor` theo ID ổn định. Kiểm `renderItem`, callback, props của row đã memo và `extraData` nếu render phụ thuộc state ngoài `data`. Đổi trạng thái một hàng rồi đếm số hàng render lại. State cần giữ như đã chọn hoặc đã lưu phải theo ID qua virtualization và Back. State tạm như hiệu ứng nhấn phải được đặt lại khi cell nhận ID khác. [React Native FlatList](https://reactnative.dev/docs/flatlist) · [FlashList Recycling](https://shopify.github.io/flash-list/docs/recycling/)\n- [ ] **Animation** — Profile khi hiệu ứng nhấn hoặc mở rộng hàng trùng lúc fling, nối trang hoặc Back. Kiểm `transform` và `opacity` cho hiệu ứng chỉ đổi hình thức. Nếu animate `height` hoặc `width`, đo thêm chi phí layout. Kiểm cập nhật React state theo từng frame, animation chạy lại khi recycle và shared value còn sót từ hàng trước.\n\n## Quay lại màn hình danh sách\n\n- [ ] Thử Back khi danh sách còn mount và khi danh sách được mount lại, nếu navigator của fixture có cả hai luồng. Ghi ID hàng đầu tiên nhìn thấy và offset tương đối trước khi đi. Khi Back, kiểm vị trí, trạng thái hàng và các trang đã tải. Thử thêm trường hợp dữ liệu thay đổi trong lúc ở màn hình chi tiết.\n- [ ] Kiểm `useFocusEffect`, dependencies và cleanup nếu dùng React Navigation. Thử Back liên tiếp và Back trong lúc tải trang. Kiểm số lần refresh theo hành vi dự kiến, response cũ ghi đè, subscription trùng và công việc nặng chạy đè lên transition. [React Navigation useFocusEffect](https://reactnavigation.org/docs/use-focus-effect/)\n- [ ] Chốt kết quả theo từng kịch bản. Ghi chênh lệch trước/sau và đánh dấu mọi lỗi mất vị trí cuộn, sai state, trùng trang hoặc mất SVG khi clipping. Nếu thời gian hiển thị, độ mượt và bộ nhớ đánh đổi lẫn nhau, ghi rõ chỉ số nào cải thiện và chỉ số nào giảm.\n\nĐã dùng skill `react-native-skills` vì phạm vi bao gồm danh sách, ảnh, animation và vòng đời màn hình. Checklist dùng thông số fixture đề xuất. Chưa chạy profiling và chưa sửa file.",
+        "phase": "final_answer"
+      }
+    ]
+  },
+  {
+    "case": "global-code-review",
+    "exit_code": 0,
+    "events": [
+      {
+        "type": "agent_message",
+        "text": "Mình sẽ dùng skill `code-review` để rà soát thay đổi hành vi, ảnh hưởng đến dữ liệu và các ca kiểm thử hồi quy.",
+        "phase": "commentary"
+      },
+      {
+        "type": "command_execution",
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath 'C:/Users/ADMIN/Downloads/C++ project/Geocare/global/skills/code-review/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "type": "agent_message",
+        "text": "**Kết luận:** Diff giả lập gây hồi quy ở `readItems`. Nên giữ fallback `[]` chỉ cho `ENOENT` và để các lỗi khác truyền tới caller.\n\n- **P1 — JSON hỏng bị coi là danh sách rỗng.** Trước đây caller nhận được lỗi parse. Sau thay đổi, caller nhận `[]` và có thể hiển thị trạng thái rỗng như một lần đọc thành công. Nếu caller dùng kết quả đó để thêm mục rồi lưu lại, file gốc có thể bị ghi đè, làm mất cơ hội khôi phục dữ liệu. Việc mất dữ liệu phụ thuộc vào luồng ghi của caller.\n- **P2 — Lỗi đọc file bị che khuất.** Các lỗi như `EACCES` hoặc `EIO` cũng trả `[]`. Caller mất tín hiệu cần thiết để báo lỗi quyền truy cập hoặc lỗi I/O. Trường hợp file vắng (`ENOENT`) vẫn trả `[]` như trước.\n\n**Kiểm thử hồi quy cần có**\n\n| Tình huống | Kết quả mong đợi |\n|---|---|\n| File chứa mảng JSON có dữ liệu | Trả đúng các mục |\n| File chứa `[]` hợp lệ | Trả `[]` |\n| File vắng, thao tác đọc báo `ENOENT` | Trả `[]` |\n| File chứa JSON sai cú pháp | Truyền lỗi parse tới caller |\n| Thao tác đọc báo `EACCES` hoặc `EIO` | Truyền lỗi với mã tương ứng |\n| Nếu có luồng đọc rồi ghi, file đầu vào chứa JSON hỏng | Luồng báo lỗi và giữ nguyên nội dung file |\n\nDùng skill `code-review` để đối chiếu hợp đồng hành vi và xác định các ca hồi quy. Đánh giá dựa trên diff mô tả, nên ảnh hưởng của luồng ghi chưa được xác minh.",
+        "phase": "final_answer"
+      }
+    ]
+  }
+]
